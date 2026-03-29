@@ -1,0 +1,51 @@
+.container {
+  max-width: 900px;
+  background-color: #a37b84;
+  margin: 40px auto;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 0 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.reload-btn {
+  background: #8365aa;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.user-card {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 12px;
+  background: #c5cab9;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+}
+
+.user-card h3 { margin: 0 0 10px 0; color: #333; }
+.user-card p { margin: 5px 0; font-size: 0.9rem; color: #666; }
