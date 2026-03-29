@@ -9,7 +9,7 @@ const NotificationItem = ({ notification }) => {
   useEffect(() => {
     const timer = setTimeout(() => {
       removeNotification(notification.id);
-    }, 3000);
+    }, 20000);
     return () => clearTimeout(timer);
   }, [notification.id, removeNotification]);
 
@@ -31,7 +31,7 @@ const NotificationContainer = () => {
   const notifications = useNotificationStore((state) => state.notifications);
 
   return (
-    <div style={{ position: 'fixed', top: '20px', right: '20px', zIndex: 1000 }}>
+    <div style={{ position: 'fixed', top: '20px', right: '20px', zIndex: 20000 }}>
       {notifications.map((n) => (
         <NotificationItem key={n.id} notification={n} />
       ))}
